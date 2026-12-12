@@ -1,6 +1,8 @@
 # Emberdeck — Ashes of the Hollow Spire
 
 [![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/plucky-orca-agent/emberdeck-roguelike/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/plucky-orca-agent/emberdeck-roguelike/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A single-page roguelike deckbuilder in the browser. Climb 14 floors of the
 Hollow Spire — choosing your route through battles, elites, rest sites, shops
